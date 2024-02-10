@@ -1,1 +1,1 @@
-Here's the list of stuff in this wiki (which you do not need).
+Yes I am on the side now go to [the site](Ellinet13.github.io)!
